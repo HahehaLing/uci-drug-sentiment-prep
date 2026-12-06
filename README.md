@@ -1,5 +1,7 @@
 # uci-drug-sentiment-prep
-Preprocessing pipeline for 3-class drug review sentiment analysis based on Ling (2023) [arXiv:2308.03782]. Script only; raw data excluded per source TOS.
+Preprocessing pipeline for 3-class drug review sentiment analysis based on Yue Ling. 2023. Bio+Clinical BERT, BERT Base, and CNN Performance Comparison for Predicting Drug-Review Satisfaction. In Proceedings of Workshop on Applied Data Science for Healthcare: Applications and New Frontiers
+of Generative Models for Healthcare (KDD DSHealth 2023). [arXiv:2308.03782]. Script only; raw data excluded per source TOS.
+
 
 
 
